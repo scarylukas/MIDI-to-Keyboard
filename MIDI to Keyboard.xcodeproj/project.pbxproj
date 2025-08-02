@@ -1,0 +1,566 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		A97D79DD2E3E6F91006FEE8E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A97D79C42E3E6F8F006FEE8E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A97D79CB2E3E6F8F006FEE8E;
+			remoteInfo = "MIDI to Keyboard";
+		};
+		A97D79E72E3E6F91006FEE8E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A97D79C42E3E6F8F006FEE8E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A97D79CB2E3E6F8F006FEE8E;
+			remoteInfo = "MIDI to Keyboard";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A97D79CC2E3E6F8F006FEE8E /* MIDI to Keyboard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "MIDI to Keyboard.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A97D79DC2E3E6F91006FEE8E /* MIDI to KeyboardTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "MIDI to KeyboardTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A97D79E62E3E6F91006FEE8E /* MIDI to KeyboardUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "MIDI to KeyboardUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A97D79CE2E3E6F8F006FEE8E /* MIDI to Keyboard */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "MIDI to Keyboard";
+			sourceTree = "<group>";
+		};
+		A97D79DF2E3E6F91006FEE8E /* MIDI to KeyboardTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "MIDI to KeyboardTests";
+			sourceTree = "<group>";
+		};
+		A97D79E92E3E6F91006FEE8E /* MIDI to KeyboardUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "MIDI to KeyboardUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A97D79C92E3E6F8F006FEE8E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A97D79D92E3E6F91006FEE8E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A97D79E32E3E6F91006FEE8E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A97D79C32E3E6F8F006FEE8E = {
+			isa = PBXGroup;
+			children = (
+				A97D79CE2E3E6F8F006FEE8E /* MIDI to Keyboard */,
+				A97D79DF2E3E6F91006FEE8E /* MIDI to KeyboardTests */,
+				A97D79E92E3E6F91006FEE8E /* MIDI to KeyboardUITests */,
+				A97D79CD2E3E6F8F006FEE8E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A97D79CD2E3E6F8F006FEE8E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A97D79CC2E3E6F8F006FEE8E /* MIDI to Keyboard.app */,
+				A97D79DC2E3E6F91006FEE8E /* MIDI to KeyboardTests.xctest */,
+				A97D79E62E3E6F91006FEE8E /* MIDI to KeyboardUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A97D79CB2E3E6F8F006FEE8E /* MIDI to Keyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A97D79F02E3E6F91006FEE8E /* Build configuration list for PBXNativeTarget "MIDI to Keyboard" */;
+			buildPhases = (
+				A97D79C82E3E6F8F006FEE8E /* Sources */,
+				A97D79C92E3E6F8F006FEE8E /* Frameworks */,
+				A97D79CA2E3E6F8F006FEE8E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A97D79CE2E3E6F8F006FEE8E /* MIDI to Keyboard */,
+			);
+			name = "MIDI to Keyboard";
+			packageProductDependencies = (
+			);
+			productName = "MIDI to Keyboard";
+			productReference = A97D79CC2E3E6F8F006FEE8E /* MIDI to Keyboard.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A97D79DB2E3E6F91006FEE8E /* MIDI to KeyboardTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A97D79F32E3E6F91006FEE8E /* Build configuration list for PBXNativeTarget "MIDI to KeyboardTests" */;
+			buildPhases = (
+				A97D79D82E3E6F91006FEE8E /* Sources */,
+				A97D79D92E3E6F91006FEE8E /* Frameworks */,
+				A97D79DA2E3E6F91006FEE8E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A97D79DE2E3E6F91006FEE8E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A97D79DF2E3E6F91006FEE8E /* MIDI to KeyboardTests */,
+			);
+			name = "MIDI to KeyboardTests";
+			packageProductDependencies = (
+			);
+			productName = "MIDI to KeyboardTests";
+			productReference = A97D79DC2E3E6F91006FEE8E /* MIDI to KeyboardTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A97D79E52E3E6F91006FEE8E /* MIDI to KeyboardUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A97D79F62E3E6F91006FEE8E /* Build configuration list for PBXNativeTarget "MIDI to KeyboardUITests" */;
+			buildPhases = (
+				A97D79E22E3E6F91006FEE8E /* Sources */,
+				A97D79E32E3E6F91006FEE8E /* Frameworks */,
+				A97D79E42E3E6F91006FEE8E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A97D79E82E3E6F91006FEE8E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A97D79E92E3E6F91006FEE8E /* MIDI to KeyboardUITests */,
+			);
+			name = "MIDI to KeyboardUITests";
+			packageProductDependencies = (
+			);
+			productName = "MIDI to KeyboardUITests";
+			productReference = A97D79E62E3E6F91006FEE8E /* MIDI to KeyboardUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A97D79C42E3E6F8F006FEE8E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					A97D79CB2E3E6F8F006FEE8E = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					A97D79DB2E3E6F91006FEE8E = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = A97D79CB2E3E6F8F006FEE8E;
+					};
+					A97D79E52E3E6F91006FEE8E = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = A97D79CB2E3E6F8F006FEE8E;
+					};
+				};
+			};
+			buildConfigurationList = A97D79C72E3E6F8F006FEE8E /* Build configuration list for PBXProject "MIDI to Keyboard" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A97D79C32E3E6F8F006FEE8E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A97D79CD2E3E6F8F006FEE8E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A97D79CB2E3E6F8F006FEE8E /* MIDI to Keyboard */,
+				A97D79DB2E3E6F91006FEE8E /* MIDI to KeyboardTests */,
+				A97D79E52E3E6F91006FEE8E /* MIDI to KeyboardUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A97D79CA2E3E6F8F006FEE8E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A97D79DA2E3E6F91006FEE8E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A97D79E42E3E6F91006FEE8E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A97D79C82E3E6F8F006FEE8E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A97D79D82E3E6F91006FEE8E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A97D79E22E3E6F91006FEE8E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A97D79DE2E3E6F91006FEE8E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A97D79CB2E3E6F8F006FEE8E /* MIDI to Keyboard */;
+			targetProxy = A97D79DD2E3E6F91006FEE8E /* PBXContainerItemProxy */;
+		};
+		A97D79E82E3E6F91006FEE8E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A97D79CB2E3E6F8F006FEE8E /* MIDI to Keyboard */;
+			targetProxy = A97D79E72E3E6F91006FEE8E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A97D79EE2E3E6F91006FEE8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 37ESJ57DQJ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A97D79EF2E3E6F91006FEE8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 37ESJ57DQJ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A97D79F12E3E6F91006FEE8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "MIDI to Keyboard/MIDI_to_Keyboard.entitlements";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 37ESJ57DQJ;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "MIDI to Keyboard";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ScaryTeam.MIDI-to-Keyboard";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A97D79F22E3E6F91006FEE8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "MIDI to Keyboard/MIDI_to_Keyboard.entitlements";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 37ESJ57DQJ;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "MIDI to Keyboard";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ScaryTeam.MIDI-to-Keyboard";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A97D79F42E3E6F91006FEE8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 37ESJ57DQJ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ScaryTeam.MIDI-to-KeyboardTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MIDI to Keyboard.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MIDI to Keyboard";
+			};
+			name = Debug;
+		};
+		A97D79F52E3E6F91006FEE8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 37ESJ57DQJ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ScaryTeam.MIDI-to-KeyboardTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MIDI to Keyboard.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MIDI to Keyboard";
+			};
+			name = Release;
+		};
+		A97D79F72E3E6F91006FEE8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 37ESJ57DQJ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ScaryTeam.MIDI-to-KeyboardUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "MIDI to Keyboard";
+			};
+			name = Debug;
+		};
+		A97D79F82E3E6F91006FEE8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 37ESJ57DQJ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ScaryTeam.MIDI-to-KeyboardUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "MIDI to Keyboard";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A97D79C72E3E6F8F006FEE8E /* Build configuration list for PBXProject "MIDI to Keyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A97D79EE2E3E6F91006FEE8E /* Debug */,
+				A97D79EF2E3E6F91006FEE8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A97D79F02E3E6F91006FEE8E /* Build configuration list for PBXNativeTarget "MIDI to Keyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A97D79F12E3E6F91006FEE8E /* Debug */,
+				A97D79F22E3E6F91006FEE8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A97D79F32E3E6F91006FEE8E /* Build configuration list for PBXNativeTarget "MIDI to KeyboardTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A97D79F42E3E6F91006FEE8E /* Debug */,
+				A97D79F52E3E6F91006FEE8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A97D79F62E3E6F91006FEE8E /* Build configuration list for PBXNativeTarget "MIDI to KeyboardUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A97D79F72E3E6F91006FEE8E /* Debug */,
+				A97D79F82E3E6F91006FEE8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A97D79C42E3E6F8F006FEE8E /* Project object */;
+}
