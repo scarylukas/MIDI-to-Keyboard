@@ -5,7 +5,6 @@
 //  Created by Łukasz Kamiński on 02/08/2025.
 //
 
-
 import Foundation
 import CoreMIDI
 import AppKit
@@ -19,6 +18,7 @@ class MIDIManager: ObservableObject {
     private var client = MIDIClientRef()
     private var inPort = MIDIPortRef()
     private var connectedSrc: MIDIEndpointRef?
+    private var activeNotes: [UInt8] = [] // Przechowywanie naciśniętych klawiszy MIDI
 
     private init() {
         MIDIClientCreate("MIDIClient" as CFString, nil, nil, &client)
@@ -47,7 +47,7 @@ class MIDIManager: ObservableObject {
         let src = MIDIGetSource(index)
         MIDIPortConnectSource(inPort, src, nil)
         connectedSrc = src
-        log("✅ Połączono z: \(devices[index])")
+        log("✅ Connected to: \(devices[index])")
     }
 
     func handle(packetList: UnsafePointer<MIDIPacketList>) {
@@ -58,16 +58,30 @@ class MIDIManager: ObservableObject {
             let velocity = packet.data.2
 
             if status == 0x90 && velocity > 0 {
-                let settings = AppSettings.shared
-                if let key = settings.midiNoteToKey[note] {
-                    log("🎵 Note \(note) → \(key)")
-                    typeKey(key)
-                } else {
-                    log("⚠️ Note \(note) not assigned")
+                activeNotes.append(note) // Dodaj do aktywnych klawiszy
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.05) {
+                    self.processActiveNotes()
+                }
+            } else if status == 0x80 || (status == 0x90 && velocity == 0) {
+                // Zwalnianie klawisza
+                if let index = activeNotes.firstIndex(of: note) {
+                    activeNotes.remove(at: index)
                 }
             }
 
             packet = MIDIPacketNext(&packet).pointee
+        }
+    }
+
+    private func processActiveNotes() {
+        let settings = AppSettings.shared
+        for note in activeNotes {
+            if let key = settings.midiNoteToKey[note] {
+                log("🎵 Note \(note) → \(key)")
+                typeKey(key)
+            } else {
+                log("⚠️ Note \(note) not assigned")
+            }
         }
     }
 
