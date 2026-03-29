@@ -12,7 +12,7 @@ struct KeyboardMappingView: View {
 
     var body: some View {
         VStack(alignment: .leading) {
-            Text("🎚 Maps note MIDI → Keyboard:")
+            Text("Map MIDI notes to keyboard keys")
                 .font(.headline)
             ScrollView {
                 ForEach(settings.midiNoteToKey.sorted(by: { $0.key < $1.key }), id: \.key) { element in
@@ -30,7 +30,7 @@ struct KeyboardMappingView: View {
                     }
                 }
             }
-            .frame(maxHeight: 200)
+            .frame(maxHeight: 260)
         }
     }
 }

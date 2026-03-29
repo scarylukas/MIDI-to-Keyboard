@@ -29,6 +29,24 @@ class AppSettings: ObservableObject {
         }
     }
 
+    @Published var targetBundleIdentifier: String {
+        didSet {
+            UserDefaults.standard.set(targetBundleIdentifier, forKey: "targetBundleIdentifier")
+        }
+    }
+
+    @Published var sendOnlyToTargetApp: Bool {
+        didSet {
+            UserDefaults.standard.set(sendOnlyToTargetApp, forKey: "sendOnlyToTargetApp")
+        }
+    }
+
+    @Published var requireTargetAppToBeFrontmost: Bool {
+        didSet {
+            UserDefaults.standard.set(requireTargetAppToBeFrontmost, forKey: "requireTargetAppToBeFrontmost")
+        }
+    }
+
     var midiNoteToKey: [UInt8: String] {
         get { profiles[selectedProfile] ?? [:] }
         set {
@@ -39,6 +57,9 @@ class AppSettings: ObservableObject {
 
     private init() {
         selectedMidiIndex = UserDefaults.standard.integer(forKey: "selectedMidiIndex")
+        targetBundleIdentifier = UserDefaults.standard.string(forKey: "targetBundleIdentifier") ?? ""
+        sendOnlyToTargetApp = UserDefaults.standard.object(forKey: "sendOnlyToTargetApp") as? Bool ?? true
+        requireTargetAppToBeFrontmost = UserDefaults.standard.object(forKey: "requireTargetAppToBeFrontmost") as? Bool ?? true
 
         if let data = UserDefaults.standard.data(forKey: "midiProfiles"),
            let decoded = try? JSONDecoder().decode([String: [UInt8: String]].self, from: data) {
@@ -67,5 +88,4 @@ class AppSettings: ObservableObject {
         UserDefaults.standard.set(selectedProfile, forKey: "selectedProfile")
     }
 }
-
 
