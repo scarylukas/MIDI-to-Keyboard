@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MIDI to Keyboard</title>
+  <meta name="description" content="Play keyboard-only music games on macOS with a real MIDI controller.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">macOS utility for virtual instruments</p>
+        <h1>Play keyboard-only games with a real MIDI controller.</h1>
+        <p class="lede">
+          MIDI to Keyboard converts incoming MIDI notes into keyboard input so you can play
+          Roblox piano experiences and similar games with proper keys instead of memorizing
+          computer-keyboard shortcuts.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#download">How To Download</a>
+          <a class="button secondary" href="#setup">How It Works</a>
+        </div>
+        <p class="small-note">
+          Signed for direct distribution outside the Mac App Store.
+        </p>
+      </div>
+      <div class="hero-card">
+        <div class="card-panel">
+          <span class="panel-label">Best for</span>
+          <h2>Roblox and piano-style game inputs</h2>
+          <ul>
+            <li>Choose a target application</li>
+            <li>Require it to be frontmost</li>
+            <li>Apply the built-in Roblox preset</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="grid two-up">
+        <article class="feature">
+          <h3>Why this exists</h3>
+          <p>
+            Many music minigames accept only standard keyboard input. That makes expressive
+            playing awkward or nearly impossible on a normal keyboard. MIDI to Keyboard bridges
+            that gap by translating notes from your MIDI device into keyboard events.
+          </p>
+        </article>
+        <article class="feature">
+          <h3>Safer than global input by default</h3>
+          <p>
+            The app can target a specific application and optionally refuse to send anything
+            unless that app is currently frontmost. This reduces accidental keystrokes in the
+            wrong window.
+          </p>
+        </article>
+      </section>
+
+      <section class="grid three-up">
+        <article class="tile">
+          <h3>MIDI Input</h3>
+          <p>Select your keyboard or MIDI interface directly from the app.</p>
+        </article>
+        <article class="tile">
+          <h3>Custom Mapping</h3>
+          <p>Map individual MIDI notes to keyboard characters and keep your preferred layout.</p>
+        </article>
+        <article class="tile">
+          <h3>Targeted Output</h3>
+          <p>Send input only to the chosen app instead of broadcasting globally.</p>
+        </article>
+      </section>
+
+      <section class="setup" id="setup">
+        <div>
+          <p class="eyebrow">Setup</p>
+          <h2>How to start in a few minutes</h2>
+        </div>
+        <ol class="steps">
+          <li>Download the latest release and open the app on macOS.</li>
+          <li>Grant Accessibility access when prompted.</li>
+          <li>Select your MIDI device in the app.</li>
+          <li>Choose Roblox or another target application.</li>
+          <li>Apply the Roblox preset or configure your own note mapping.</li>
+          <li>Bring the target app to the front and start playing.</li>
+        </ol>
+      </section>
+
+      <section class="grid two-up" id="download">
+        <article class="feature">
+          <h3>Download</h3>
+          <p>
+            Download the latest signed build from the GitHub Releases page for this repository.
+            When you publish the public repo, point users to the newest release artifact there.
+          </p>
+        </article>
+        <article class="feature">
+          <h3>What users are getting</h3>
+          <p>
+            A signed macOS application that listens for MIDI note events, maps them to keyboard
+            keys, and sends them to a chosen target app such as Roblox.
+          </p>
+        </article>
+      </section>
+
+      <section class="callout">
+        <div>
+          <p class="eyebrow">Compatibility</p>
+          <h2>Important note about macOS security</h2>
+          <p>
+            The app is intended for direct distribution outside the Mac App Store. Depending on
+            how a specific game handles input, some titles may still ignore synthetic keyboard
+            events. For the smoothest first-run experience after download, notarization is also
+            recommended in addition to signing.
+          </p>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

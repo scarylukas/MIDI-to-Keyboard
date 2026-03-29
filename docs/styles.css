@@ -1,0 +1,255 @@
+:root {
+  --bg: #f6efe4;
+  --paper: rgba(255, 251, 245, 0.82);
+  --ink: #1f1a17;
+  --muted: #63584d;
+  --accent: #c14d2f;
+  --accent-deep: #8f341d;
+  --line: rgba(31, 26, 23, 0.09);
+  --shadow: 0 24px 60px rgba(69, 39, 19, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(193, 77, 47, 0.18), transparent 30%),
+    radial-gradient(circle at 85% 20%, rgba(74, 122, 104, 0.18), transparent 24%),
+    linear-gradient(180deg, #f9f3e9 0%, var(--bg) 100%);
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.page-shell {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 32px 0 72px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 28px;
+  align-items: stretch;
+  padding: 28px 0 48px;
+}
+
+.hero-copy,
+.hero-card,
+.feature,
+.tile,
+.setup,
+.callout {
+  background: var(--paper);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+}
+
+.hero-copy {
+  padding: 42px;
+}
+
+.hero-copy h1,
+.setup h2,
+.callout h2 {
+  margin: 0;
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+
+.hero-copy h1 {
+  font-size: clamp(3.2rem, 7vw, 5.8rem);
+}
+
+.lede {
+  max-width: 640px;
+  font-size: 1.08rem;
+  line-height: 1.7;
+  color: var(--muted);
+  margin: 24px 0 0;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.73rem;
+  color: var(--accent-deep);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: transform 180ms ease, opacity 180ms ease, background-color 180ms ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button.primary {
+  background: var(--accent);
+  color: #fff7f1;
+}
+
+.button.secondary {
+  background: rgba(255, 255, 255, 0.65);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+.small-note {
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.hero-card {
+  padding: 18px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-card::before {
+  content: "";
+  position: absolute;
+  inset: auto -40px -50px auto;
+  width: 220px;
+  height: 220px;
+  background: radial-gradient(circle, rgba(193, 77, 47, 0.18), transparent 70%);
+}
+
+.card-panel {
+  height: 100%;
+  border-radius: 22px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.8), rgba(245, 232, 216, 0.82));
+  border: 1px solid rgba(31, 26, 23, 0.08);
+  padding: 28px;
+}
+
+.panel-label {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(193, 77, 47, 0.12);
+  color: var(--accent-deep);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.hero-card h2 {
+  font-size: 2rem;
+  margin: 18px 0 14px;
+  line-height: 1.05;
+}
+
+.hero-card ul {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.grid {
+  display: grid;
+  gap: 22px;
+  margin-top: 22px;
+}
+
+.two-up {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.three-up {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.feature,
+.tile,
+.setup,
+.callout {
+  padding: 28px;
+}
+
+.feature h3,
+.tile h3 {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+}
+
+.feature p,
+.tile p,
+.callout p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.setup {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 24px;
+}
+
+.setup h2,
+.callout h2 {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+}
+
+.steps {
+  margin: 0;
+  padding-left: 22px;
+  color: var(--ink);
+  line-height: 1.9;
+}
+
+.callout {
+  margin-top: 22px;
+  background: linear-gradient(135deg, rgba(36, 33, 31, 0.95), rgba(83, 44, 26, 0.95));
+  color: #fff5eb;
+}
+
+.callout .eyebrow,
+.callout p {
+  color: rgba(255, 245, 235, 0.82);
+}
+
+@media (max-width: 900px) {
+  .hero,
+  .two-up,
+  .three-up,
+  .setup {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy {
+    padding: 30px;
+  }
+
+  .page-shell {
+    width: min(100% - 24px, 1120px);
+    padding-top: 20px;
+  }
+}
